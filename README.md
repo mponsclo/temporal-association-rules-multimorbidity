@@ -6,11 +6,11 @@
 [![Presentation](https://img.shields.io/badge/Slides-PDF-orange)](docs/presentation.pdf)
 [![Paper](https://img.shields.io/badge/Paper-BMC%20Medical%20Informatics-brightgreen)](https://doi.org/10.1186/s12911-023-02287-0)
 
-Patients with multiple chronic conditions generate complex, longitudinal clinical histories that standard association rules fail to capture — they treat each visit in isolation and ignore the temporal order of clinical events. This project mines **sequential clinical patterns** from primary care EHR data, finding rules of the form:
+Patients with multiple chronic conditions generate complex, longitudinal clinical histories that standard association rules fail to capture, since they treat each visit in isolation and ignore the temporal order of clinical events. This project mines **sequential clinical patterns** from primary care EHR data, finding rules of the form:
 
 > X₁ ⟹ X₂ ⟹ ... ⟹ Xₙ
 
-where each Xᵢ is a set of clinical events (diagnoses, drugs, symptoms, body findings) and each arrow enforces a configurable time interval between visits. Two formulations are provided, built on the Apriori framework extended with a temporal dimension ([Zhan Li et al.](https://doi.org/10.1145/3183565.3183579)), and validated on coded EHR data (CIM-10, ATC-7, CIAP-2, SNOMED) from a Catalan primary care cohort.
+where each Xᵢ is a set of clinical events (diagnoses, drugs, symptoms, body findings) and each arrow enforces a configurable time interval between visits. Two formulations are provided, built on the Apriori framework extended with a temporal dimension ([Zhan Li et al.](https://doi.org/10.1109/FSKD.2017.8392995)), and validated on coded EHR data (CIM-10, ATC-7, CIAP-2, SNOMED) from a Catalan primary care cohort.
 
 Master's Thesis — Universitat Politècnica de Catalunya (UPC), 2022
 **Author**: Marcel Pons Cloquells · **Supervisors**: Alicia Ageno & Neus Català
